@@ -1,46 +1,29 @@
-# Astro Starter Kit: Basics
+# 📸 aPRINTure — Official Website
 
-```sh
-npm create astro@latest -- --template basics
-```
+Welcome to the official website repository for **aPRINTure**, a project dedicated to bringing photography, beautiful 3D-printed art, creativity, and technology together.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+This repo contains the codebase for the public-facing website - fast, modern, and designed with a focus on simplicity, performance, and a good user experience.
 
-## 🚀 Project Structure
+---
 
-Inside of your Astro project, you'll see the following folders and files:
+## 🚀 Tech Stack
 
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
-```
+- **Astro** — Our SSG of Choice
+- **Tailwind CSS** — It's CSS Ladies and Gentlemen
+- **Directus CMS / API** — Our CMS / API
+- **Coolify** — 1-click Deployment
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+---
 
-## 🧞 Commands
+## ✨ Features
 
-All commands are run from the root of the project, from a terminal:
+- ⚡ Fast & Furious (Astro)
+- 🎨 Clean & Responsive UI
+- 📄 SEO-optimized Pages
+- 📸 Showcase for 3D-printed Creations
+- 🧩 Modular & Scalable Project Structure
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+## 👀 Authors
 
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+- **Filip Steficar** - Photographer, Artist, Web Developer
+- **Viktorija Jaksic** - Marketing Specialist, Loving Support
